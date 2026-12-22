@@ -57,34 +57,29 @@ Also live: [Predectium](https://predectium.com), [Palmi](https://palmi.app), [Se
 
 ## How I build
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/build-decide.png" alt="Personal fit 55 percent, current opportunity 45 percent, numbers from the model zero" width="100%">
-      <br><b>Code decides. The model explains.</b>
-      <br>In <a href="https://brandononchain.com/case-studies/roam">ROAM</a>, my travel app in progress, code computes every score. The model only puts it into words.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/build-ask.png" alt="An agent asking for approval to send an email" width="100%">
-      <br><b>Agents ask first.</b>
-      <br>In <a href="https://lobstack.ai">Lobstack</a>, nothing gets sent, spent or deleted until a person says yes.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/build-receipt.png" alt="Receipt fields: served model, tokens, cost, savings and baseline reason" width="100%">
-      <br><b>Every model call gets a receipt.</b>
-      <br>The <a href="https://brandononchain.com/case-studies/lobstack">Lobstack gateway</a> reports which model answered, what it cost and what any saving was measured against.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/build-stop.png" alt="Two checks pass, one is unknown, so no call is placed" width="100%">
-      <br><b>When in doubt, it stops.</b>
-      <br><a href="https://brandononchain.com/case-studies/otto">Otto</a>, my phone agent in progress, needs every check to pass before it dials. Unknown counts as no.
-    </td>
-  </tr>
-</table>
+I came to this from sales. I did ten years of it before I moved into product and engineering, and I learned to build by doing it over and over until things worked.
 
-**Stack:** TypeScript, Python, React, Next.js, Expo, Postgres, Supabase, Claude, OpenAI, Gemini, MCP, Vercel, Railway, Google Cloud, Terraform.
+So I still start with the person who has to use the thing. What are they doing by hand today? What would they gladly pay to stop doing? If I can't answer that, I'm not ready to write code.
+
+Then I build the smallest version that helps and get it in front of someone. I'd rather ship something small and fix it than spend a month planning something big. It goes live, I see what people do with it, and I change it.
+
+I'm careful with AI too. It will make things up with a straight face, so I check the important numbers in code. And if something isn't finished, I'll tell you it isn't finished.
+
+## Stack
+
+| Area | What I use |
+| :-- | :-- |
+| **Languages** | Rust, TypeScript, JavaScript, Python, Solidity, Swift, SQL, Pine Script, MQL5 |
+| **Models** | Claude, Grok, OpenAI, Gemini, DeepSeek, Qwen, Ollama, llama.cpp |
+| **Agents and ML** | MCP, LangChain, LangGraph, AutoGen, RAG, Hugging Face, PyTorch, scikit-learn |
+| **Apps** | React, Next.js, React Native, Expo, Tauri, Tailwind CSS |
+| **Backend** | Node.js, FastAPI, Axum, Stripe, Resend |
+| **Data** | Postgres, Neon, Supabase, pgvector, Redis, Upstash, SQLite, Prisma, BigQuery, Airtable |
+| **Infrastructure** | Tailscale, Docker, Vercel, Railway, Google Cloud, AWS, Azure, Terraform, GitHub Actions |
+| **Onchain** | Solana, Base, Ethereum, x402, Helius |
+| **Trading** | TradingView, MetaTrader 5, Kalshi, Polymarket |
+| **Automation** | n8n, Apify, Playwright, FFmpeg, Remotion |
+| **Everyday tools** | Claude Code, Cursor, Figma, Framer, Unreal Engine, Blender |
 
 ## Work with me
 
